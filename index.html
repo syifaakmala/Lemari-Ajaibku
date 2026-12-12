@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#073941" />
+    <title>Lemari Ajaibku • Petualangan Bahasa Arab</title>
+    <meta
+      name="description"
+      content="Bantu Lulu, Zaid, dan Zahra menemukan enam nama pakaian dalam bahasa Arab. Lima misi interaktif untuk kelas III MI dan SD."
+    />
+    <link rel="icon" href="bintang.svg" type="image/svg+xml" />
+    <link rel="manifest" href="app.webmanifest" />
+    <link rel="preload" as="image" href="art/1.png" />
+    <link rel="stylesheet" href="main.css" />
+    <script defer src="phaser.min.js"></script>
+    <script defer src="audio/dialog.js"></script>
+    <script defer src="sound.js"></script>
+    <script defer src="main.js"></script>
+    <script defer src="missions.js"></script>
+    <script defer src="studio.js"></script>
+    <script defer src="extra.js"></script>
+    <script defer src="guru.js"></script>
+    <script defer src="magic.js"></script>
+    <script defer src="start.js"></script>
+  </head>
+  <body>
+    <main id="app">
+      <div id="frame">
+        <div id="stage" aria-label="Lemari Ajaibku">
+          <img
+            id="scene"
+            src="art/1.png"
+            alt="Zaid dan Zahra bertemu Lulu, lemari ajaib"
+            draggable="false"
+          />
+          <div id="interactive"></div>
+          <div id="fx" aria-hidden="true"></div>
+          <div id="caption" role="status" dir="auto" hidden></div>
+          <div id="notice" role="status" hidden></div>
+          <div id="loader" hidden>Membuka lemari…</div>
+        </div>
+      </div>
+      <nav id="dock" aria-label="Menu permainan"></nav>
+    </main>
+    <div id="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" hidden></div>
+    <div id="alert" role="status" hidden></div>
+    <noscript>Aktifkan JavaScript untuk memainkan Lemari Ajaibku.</noscript>
+  </body>
+</html>
